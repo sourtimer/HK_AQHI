@@ -1,0 +1,14 @@
+Model,Feature_Group,Feature,Coefficient,Selected,Abs_Coefficient,Category
+Lasso,B_History_Calendar,numeric__Lag_1,1.0019964999052813,True,1.0019964999052813,Historical AQHI
+Lasso,B_History_Calendar,calendar__Hour_13,0.1124214268972277,True,0.1124214268972277,Hour
+Lasso,B_History_Calendar,calendar__Hour_14,0.072871723350253,True,0.072871723350253,Hour
+Lasso,B_History_Calendar,calendar__Hour_12,0.0721096698251254,True,0.0721096698251254,Hour
+Lasso,B_History_Calendar,calendar__Hour_11,0.0533204988971417,True,0.0533204988971417,Hour
+Lasso,B_History_Calendar,calendar__Hour_15,0.0516524351767973,True,0.0516524351767973,Hour
+Lasso,B_History_Calendar,numeric__Rolling_Mean_24,0.0453538602154094,True,0.0453538602154094,Historical AQHI
+Lasso,B_History_Calendar,calendar__Hour_16,0.0389533704413104,True,0.0389533704413104,Hour
+Lasso,B_History_Calendar,numeric__Lag_168,0.0195953242378144,True,0.0195953242378144,Historical AQHI
+Lasso,B_History_Calendar,numeric__Lag_24,0.0178681965985752,True,0.0178681965985752,Historical AQHI
+Lasso,B_History_Calendar,calendar__Hour_17,0.0112154873022735,True,0.0112154873022735,Hour
+Lasso,B_History_Calendar,numeric__Month_cos,0.009393959337759,True,0.009393959337759,Month (cyclical)
+Lasso,B_History_Calendar,numeric__Month_sin,0.0047333878594991,True,0.0047333878594991,Month (cyclical)

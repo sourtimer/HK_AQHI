@@ -1,0 +1,3 @@
+Model,N_Knots,Degree,Knot_Range,Extrapolation
+Spline (history + hour),4,3,0-24 hours,periodic
+Spline (history + all calendar),4,3,0-24 hours,periodic

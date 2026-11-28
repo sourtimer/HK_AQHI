@@ -1,0 +1,7 @@
+Model,Feature_Group,Alpha,Training_Samples,Training_Start,Training_End,Features,Model_File
+Ridge,F0_History,1e-05,8486,2025-07-08,2026-06-30,"Lag_1, Lag_24, Lag_168, Rolling_Mean_24",ridge_f0_history.joblib
+Ridge,F1_History_Hour,100.0,8486,2025-07-08,2026-06-30,"Lag_1, Lag_24, Lag_168, Rolling_Mean_24, Hour",ridge_f1_history_hour.joblib
+Ridge,F4_History_All,100.0,8486,2025-07-08,2026-06-30,"Lag_1, Lag_24, Lag_168, Rolling_Mean_24, Hour, Weekday, Month_sin, Month_cos",ridge_f4_history_all.joblib
+Lasso,F0_History,1e-05,8486,2025-07-08,2026-06-30,"Lag_1, Lag_24, Lag_168, Rolling_Mean_24",lasso_f0_history.joblib
+Lasso,F1_History_Hour,0.0031622776601683,8486,2025-07-08,2026-06-30,"Lag_1, Lag_24, Lag_168, Rolling_Mean_24, Hour",lasso_f1_history_hour.joblib
+Lasso,F4_History_All,0.0031622776601683,8486,2025-07-08,2026-06-30,"Lag_1, Lag_24, Lag_168, Rolling_Mean_24, Hour, Weekday, Month_sin, Month_cos",lasso_f4_history_all.joblib

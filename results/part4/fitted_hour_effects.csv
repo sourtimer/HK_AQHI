@@ -1,0 +1,49 @@
+Hour,Calendar_Scope,Fitted_Hour_Effect_Centered,Other_Features,Observed_Hour_Mean,Observed_N
+1,Hour only,-0.11318087014503408,History at training medians; Weekday=Monday; Month=June,3.2169014084507044,355
+2,Hour only,-0.11443074764931183,History at training medians; Weekday=Monday; Month=June,3.1380281690140843,355
+3,Hour only,-0.1067653955308181,History at training medians; Weekday=Monday; Month=June,3.064788732394366,355
+4,Hour only,-0.09188029074287885,History at training medians; Weekday=Monday; Month=June,3.016901408450704,355
+5,Hour only,-0.07147091023882046,History at training medians; Weekday=Monday; Month=June,2.971830985915493,355
+6,Hour only,-0.04723273097196756,History at training medians; Weekday=Monday; Month=June,2.923943661971831,355
+7,Hour only,-0.020861229895646538,History at training medians; Weekday=Monday; Month=June,2.8901408450704227,355
+8,Hour only,0.005948116036816664,History at training medians; Weekday=Monday; Month=June,2.895774647887324,355
+9,Hour only,0.03149982987209654,History at training medians; Weekday=Monday; Month=June,2.9183098591549297,355
+10,Hour only,0.05428300397252439,History at training medians; Weekday=Monday; Month=June,3.0028490028490027,351
+11,Hour only,0.07352500796305828,History at training medians; Weekday=Monday; Month=June,3.1424501424501425,351
+12,Hour only,0.0886377807843135,History at training medians; Weekday=Monday; Month=June,3.2951289398280803,349
+13,Hour only,0.09903326137690494,History at training medians; Weekday=Monday; Month=June,3.47008547008547,351
+14,Hour only,0.10412338868144788,History at training medians; Weekday=Monday; Month=June,3.5954415954415953,351
+15,Hour only,0.10332010163855765,History at training medians; Weekday=Monday; Month=June,3.6894586894586894,351
+16,Hour only,0.0960353391888491,History at training medians; Weekday=Monday; Month=June,3.7635327635327633,351
+17,Hour only,0.08168104027293754,History at training medians; Weekday=Monday; Month=June,3.7960339943342776,353
+18,Hour only,0.060147743676787435,History at training medians; Weekday=Monday; Month=June,3.770538243626062,353
+19,Hour only,0.033240387567760266,History at training medians; Weekday=Monday; Month=June,3.7014084507042253,355
+20,Hour only,0.003242509958565787,History at training medians; Weekday=Monday; Month=June,3.6140845070422536,355
+21,Hour only,-0.027562351138084473,History at training medians; Weekday=Monday; Month=June,3.526760563380282,355
+22,Hour only,-0.056890657709479875,History at training medians; Weekday=Monday; Month=June,3.4225352112676055,355
+23,Hour only,-0.08245887174291067,History at training medians; Weekday=Monday; Month=June,3.3380281690140845,355
+24,Hour only,-0.10198345522566532,History at training medians; Weekday=Monday; Month=June,3.27887323943662,355
+1,All,-0.11411138385174358,History at training medians; Weekday=Monday; Month=June,3.2169014084507044,355
+2,All,-0.116279643529686,History at training medians; Weekday=Monday; Month=June,3.1380281690140843,355
+3,All,-0.10941647458483761,History at training medians; Weekday=Monday; Month=June,3.064788732394366,355
+4,All,-0.09518839063051043,History at training medians; Weekday=Monday; Month=June,3.016901408450704,355
+5,All,-0.07526190528001431,History at training medians; Weekday=Monday; Month=June,2.971830985915493,355
+6,All,-0.05130353214665995,History at training medians; Weekday=Monday; Month=June,2.923943661971831,355
+7,All,-0.024979784843758956,History at training medians; Weekday=Monday; Month=June,2.8901408450704227,355
+8,All,0.002042823015378392,History at training medians; Weekday=Monday; Month=June,2.895774647887324,355
+9,All,0.028097777817441827,History at training medians; Weekday=Monday; Month=June,2.9183098591549297,355
+10,All,0.051683201366019116,History at training medians; Weekday=Monday; Month=June,3.0028490028490027,351
+11,All,0.07195575713229418,History at training medians; Weekday=Monday; Month=June,3.1424501424501425,351
+12,All,0.08823674400435255,History at training medians; Weekday=Monday; Month=June,3.2951289398280803,349
+13,All,0.09984746087027574,History at training medians; Weekday=Monday; Month=June,3.47008547008547,351
+14,All,0.10610920661814927,History at training medians; Weekday=Monday; Month=June,3.5954415954415953,351
+15,All,0.1063432801360551,History at training medians; Weekday=Monday; Month=June,3.6894586894586894,351
+16,All,0.0998709803120783,History at training medians; Weekday=Monday; Month=June,3.7635327635327633,351
+17,All,0.08601360603430175,History at training medians; Weekday=Monday; Month=June,3.7960339943342776,353
+18,All,0.06459644216366689,History at training medians; Weekday=Monday; Month=June,3.770538243626062,353
+19,All,0.037460717452543424,History at training medians; Weekday=Monday; Month=June,3.7014084507042253,355
+20,All,0.0069516466261587695,History at training medians; Weekday=Monday; Month=June,3.6140845070422536,355
+21,All,-0.024585555590261432,History at training medians; Weekday=Monday; Month=June,3.526760563380282,355
+22,All,-0.05480567447148843,History at training medians; Weekday=Monday; Month=June,3.4225352112676055,355
+23,All,-0.08136349529229614,History at training medians; Weekday=Monday; Month=June,3.3380281690140845,355
+24,All,-0.1019138033274567,History at training medians; Weekday=Monday; Month=June,3.27887323943662,355

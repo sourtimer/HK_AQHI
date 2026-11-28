@@ -1,0 +1,7 @@
+Model,Feature_Group,Model_File,Status,Problems
+Ridge,F0_History,ridge_f0_history.joblib,PASS,
+Ridge,F1_History_Hour,ridge_f1_history_hour.joblib,PASS,
+Ridge,F4_History_All,ridge_f4_history_all.joblib,PASS,
+Lasso,F0_History,lasso_f0_history.joblib,PASS,
+Lasso,F1_History_Hour,lasso_f1_history_hour.joblib,PASS,
+Lasso,F4_History_All,lasso_f4_history_all.joblib,PASS,

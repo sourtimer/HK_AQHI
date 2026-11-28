@@ -1,0 +1,9 @@
+Model,Check,Max_absolute_difference
+Ridge F0_History,dev refit compatibility (primary remains delivered model),2.930988785010413e-14
+Ridge F1_History_Hour,dev refit compatibility (primary remains delivered model),1.513389413787536e-11
+Ridge F4_History_All,dev refit compatibility (primary remains delivered model),6.713718470052754e-11
+Lasso F0_History,dev refit compatibility (primary remains delivered model),4.440892098500626e-16
+Lasso F1_History_Hour,dev refit compatibility (primary remains delivered model),4.440892098500626e-16
+Lasso F4_History_All,dev refit compatibility (primary remains delivered model),4.440892098500626e-16
+Spline (history + hour),dev refit compatibility (primary remains delivered model),8.881784197001252e-16
+Spline (history + all calendar),dev refit compatibility (primary remains delivered model),1.3322676295501878e-15

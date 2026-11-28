@@ -1,0 +1,9 @@
+Scenario,Split,Positions,Common_N,Missing_target,Missing_history
+main,Development,8760,8486,17,271
+main,Test,1488,1450,7,37
+code10,Development,8760,8486,17,271
+code10,Test,1488,1450,7,37
+no_star_target,Development,8760,8294,17,271
+no_star_target,Test,1488,1424,7,37
+no_star_history,Development,8760,7421,17,271
+no_star_history,Test,1488,1264,7,37

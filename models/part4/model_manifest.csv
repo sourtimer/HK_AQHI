@@ -1,0 +1,3 @@
+Model,Feature_Group,Model_File,N_Knots,Degree,Training_Rows,Training_Start,Training_End,Reload_Prediction_Check
+Spline (history + hour),S1_History_HourSpline,spline_history_hour.joblib,4,3,8486,2025-07-08,2026-06-30,PASS
+Spline (history + all calendar),S4_History_AllSpline,spline_history_all.joblib,4,3,8486,2025-07-08,2026-06-30,PASS

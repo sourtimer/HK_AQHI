@@ -1,0 +1,15 @@
+Part,Model,Feature_Group,Rows,Aligned
+part2,OLS (history + calendar),F4_History_All,2880,True
+part2,OLS (history),F0_History,2880,True
+part2,Persistence,Lag_1_Only,2880,True
+part3,Lasso,F0_History,2880,True
+part3,Lasso,F1_History_Hour,2880,True
+part3,Lasso,F4_History_All,2880,True
+part3,Ridge,F0_History,2880,True
+part3,Ridge,F1_History_Hour,2880,True
+part3,Ridge,F4_History_All,2880,True
+part4,OLS (history + calendar),F4_History_All,2880,True
+part4,OLS (history),F0_History,2880,True
+part4,Persistence,Lag_1_Only,2880,True
+part4,Spline (history + all calendar),S4_History_AllSpline,2880,True
+part4,Spline (history + hour),S1_History_HourSpline,2880,True

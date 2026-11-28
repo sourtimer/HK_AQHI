@@ -1,0 +1,136 @@
+{
+  "status": "prespecified team models for temporal holdout evaluation",
+  "models": [
+    {
+      "Name": "Ridge F0_History",
+      "Part": "part3",
+      "File": "models\\part3\\ridge_f0_history.joblib",
+      "SHA256": "ec0312b3816264508846701f3b0a4a68313b141121fdb2f6b5f272b1aa69ef75",
+      "Alpha": 1e-05,
+      "Knots": null
+    },
+    {
+      "Name": "Ridge F1_History_Hour",
+      "Part": "part3",
+      "File": "models\\part3\\ridge_f1_history_hour.joblib",
+      "SHA256": "3e985bd018d0501af2524aa00792d702ecce45d717e1ddb88504d7fd4e6739be",
+      "Alpha": 100.0,
+      "Knots": null
+    },
+    {
+      "Name": "Ridge F4_History_All",
+      "Part": "part3",
+      "File": "models\\part3\\ridge_f4_history_all.joblib",
+      "SHA256": "04d26843df640a48c84c20c63bf07165fcc74a40448ad0aa68a155e07339cb3d",
+      "Alpha": 100.0,
+      "Knots": null
+    },
+    {
+      "Name": "Lasso F0_History",
+      "Part": "part3",
+      "File": "models\\part3\\lasso_f0_history.joblib",
+      "SHA256": "08c88b35c60b162607c550d77660a3944b69f56fa420146134c78ad56356edf2",
+      "Alpha": 1e-05,
+      "Knots": null
+    },
+    {
+      "Name": "Lasso F1_History_Hour",
+      "Part": "part3",
+      "File": "models\\part3\\lasso_f1_history_hour.joblib",
+      "SHA256": "e58b01647e409fc4e41d8d0bdbf9e67c5ba744fec1a391d7340c4fd009354d33",
+      "Alpha": 0.0031622776601683,
+      "Knots": null
+    },
+    {
+      "Name": "Lasso F4_History_All",
+      "Part": "part3",
+      "File": "models\\part3\\lasso_f4_history_all.joblib",
+      "SHA256": "e5707235cbe17e8a5dbe6e8bca371c18b0db193d5f1a6cdc51ee901aceae9d3b",
+      "Alpha": 0.0031622776601683,
+      "Knots": null
+    },
+    {
+      "Name": "Spline (history + hour)",
+      "Part": "part4",
+      "File": "models\\part4\\spline_history_hour.joblib",
+      "SHA256": "6a009fe5a230cba7280accc6d410e7310d7e0549f47395cc6de8622c029518fe",
+      "Alpha": null,
+      "Knots": 4
+    },
+    {
+      "Name": "Spline (history + all calendar)",
+      "Part": "part4",
+      "File": "models\\part4\\spline_history_all.joblib",
+      "SHA256": "9aba404e066df397a3379c7b93950f6f5c0d03620c2b5feb328ce81fc41fe483",
+      "Alpha": null,
+      "Knots": 4
+    }
+  ],
+  "primary": "load Part3/4 unchanged; fit Part2 OLS on development with author interface",
+  "sensitivity": "same frozen hyperparameters, coefficients refit on scenario development only",
+  "cv": "4 folds, 720 complete rows each; arithmetic mean of per-fold metrics",
+  "choices_before_test": {
+    "CV_MAE_choice": "Persistence",
+    "CV_RMSE_choice": "OLS (history + calendar)"
+  },
+  "input_sha256": {
+    "data\\processed\\aqhi_cleaned_long.csv": "6eb6e23bbb1ebbe131a0fe959f7f28e448752d45b26b0d90452ebeac9c2e4633",
+    "data\\processed\\aqhi_development.csv": "07ef52694d031c316e55f2af04917e65fdf0a63d58a9ca30173dbac89380355b",
+    "data\\processed\\aqhi_model_full.csv": "bd170b98d7ce411c507b95c47662ca6dfbba826fbeae792587e5a8549e6c7ea7",
+    "data\\processed\\aqhi_test.csv": "00ce292a4066a6934956c36fd45af66271fb6ea942106d97d0905a7144b0005e",
+    "models\\part3\\lasso_f0_history.joblib": "08c88b35c60b162607c550d77660a3944b69f56fa420146134c78ad56356edf2",
+    "models\\part3\\lasso_f1_history_hour.joblib": "e58b01647e409fc4e41d8d0bdbf9e67c5ba744fec1a391d7340c4fd009354d33",
+    "models\\part3\\lasso_f4_history_all.joblib": "e5707235cbe17e8a5dbe6e8bca371c18b0db193d5f1a6cdc51ee901aceae9d3b",
+    "models\\part3\\model_manifest.csv": "cd7b7e29c1234c2b1c0d665331352b4409553fb400a5114bf218f7a14cea64e2",
+    "models\\part3\\ridge_f0_history.joblib": "ec0312b3816264508846701f3b0a4a68313b141121fdb2f6b5f272b1aa69ef75",
+    "models\\part3\\ridge_f1_history_hour.joblib": "3e985bd018d0501af2524aa00792d702ecce45d717e1ddb88504d7fd4e6739be",
+    "models\\part3\\ridge_f4_history_all.joblib": "04d26843df640a48c84c20c63bf07165fcc74a40448ad0aa68a155e07339cb3d",
+    "models\\part4\\model_manifest.csv": "058f0577c9c76b9ad121a1765532cce1c5cfaf5e24cb9c4476658d422671e048",
+    "models\\part4\\spline_history_all.joblib": "9aba404e066df397a3379c7b93950f6f5c0d03620c2b5feb328ce81fc41fe483",
+    "models\\part4\\spline_history_hour.joblib": "6a009fe5a230cba7280accc6d410e7310d7e0549f47395cc6de8622c029518fe",
+    "scripts\\part2\\aqhi_baselines.py": "06f55623fc5c0e063a973542d3886362d44a1ea519a015c77c7300e23e51cacb",
+    "results\\part2\\development_input_audit.csv": "c2c3b0141007539f40562a7d249e947bc9bf180f324741bf3e0e4a1539b45dbf",
+    "results\\part2\\forward_fold_metrics.csv": "edff4ff5662294d2f3cb83db1e14f89d3f5a67f1d31fe33ed6e61271b6719e88",
+    "results\\part2\\full_development_ols_coefficients.csv": "54e0bbdc41e21f0e0f4cf904f592dc65f6fbf3fb6c9974d36906844d4a7ec935",
+    "results\\part2\\model_cv_predictions.csv": "2605f12b2e250173047ee31ff4bc744e294b3bb4d37459a83b249025b51e31fd",
+    "results\\part2\\model_cv_summary.csv": "4b91c406a11c86e450bb8d433d2dd4d723997cffd7f475f068bcbe11537ec098",
+    "results\\part2\\residuals_by_observed_change.csv": "a95247e212fd17f527c90aa1287a89e1d96273276e484ddc8c730dbab841ee92",
+    "results\\part2\\residual_autocorrelations.csv": "6d509791e143fab297f20062b408866f0ff0922f18640014e6f9d49915fd2056",
+    "results\\part3\\development_model_ready.csv": "675bcbbaa03b324953f1c99ccfb93b7b207997aa52a2086bc01f01fcaef39169",
+    "results\\part3\\feature_ablation_results.csv": "40efc5d81f163e78f04ed5e5090a936a5dee5aaed5abfd7175f92f6ab8d45ac6",
+    "results\\part3\\lasso_coefficients.csv": "289efba650f4921220264e72bf23c8dfac514ea64a8cae0953c1736a6f5471c9",
+    "results\\part3\\lasso_cv_results.csv": "553d02bf9097410d6a9f2181f631ade15701abd532fb33d41833a9e924081c5f",
+    "results\\part3\\lasso_selected_features.csv": "bca767825099903bd44150a4a7d7365bfd435ea8c5726b022f3fae7412daff52",
+    "results\\part3\\lasso_selection_by_category.csv": "4f1f53a11098298f2855a8421fac99b841782456700678e443e3b78fdf3a6e0d",
+    "results\\part3\\lasso_stability_detail.csv": "56f618764b72bcd9c02009a5581af5b246a5c6546da2b9c76629e27162fd1c8b",
+    "results\\part3\\lasso_stability_summary.csv": "2204adbdb5913418a7baa038d71ba7dde574b5b9871480968dc93968152112df",
+    "results\\part3\\lasso_summary.csv": "7849a87068c66f33f8f71a71eeb4ac669c5c0f5cedb9c97eda9c9c15caa9bd0c",
+    "results\\part3\\model_acceptance_report.csv": "deb46c596e22b139698ee1795095dfb5fdf51fd359edad2842dd97152461e925",
+    "results\\part3\\model_cv_predictions.csv": "0bad3f9d0eb56de8c8601ba947ffdd62119dfd20c990500429940926aaff5e7a",
+    "results\\part3\\model_environment.txt": "e0d6da7a9d81981d7b51be13c9f63bd78d1ebcb60e7071f93bf92b2c7049d927",
+    "results\\part3\\model_fold_diagnostics.csv": "dc66c4d1c587811064dee989a8c7ec72931dcdf7dac4b5850321fedd9a289835",
+    "results\\part3\\ridge_cv_results.csv": "5fc338a51426c6d726624f1d0cb180b619b3f5fdfe9ee26d01466d0777fd4dbf",
+    "results\\part3\\ridge_group_comparison.csv": "dbd7de5a35fa5515f6ac0d12f026e11fc04fe2fbaf001ab35c4f5b6e53f1746c",
+    "results\\part3\\ridge_refined_cv_results.csv": "b706ab6e2fd2d1b7c733400d8e410165b500c63fd0be62b425157b519b8d1fb1",
+    "results\\part3\\ridge_refined_summary.csv": "91c48350e4e36d88e25d67a8797af8fccc0487d639e3bb00b9ac5b05fcc0c96c",
+    "results\\part4\\development_input_audit.csv": "c2c3b0141007539f40562a7d249e947bc9bf180f324741bf3e0e4a1539b45dbf",
+    "results\\part4\\error_by_hour.csv": "d214bd41f2cb299042bc89eced90678873b2abecaa9712473d07cbcb6033e3de",
+    "results\\part4\\fitted_hour_effects.csv": "88ee909c8ca4fdb4086aa0ec1c21cee7e5797a0ff1edf24fc81d2e9c947533af",
+    "results\\part4\\forward_fold_metrics.csv": "9de8d099c2fc3dd5d7811b89885ccbd48974c1e3c9e344cd9d1aac7387c3d37b",
+    "results\\part4\\model_cv_predictions.csv": "1da814cf01ff2d0d0a6f4f186d1049c58ea380153380674e709aede4b6665220",
+    "results\\part4\\model_cv_summary.csv": "4e049e047d0b86a21cf6f56d507e8065acb74aa789d47ec7826bb1e13da22ffc",
+    "results\\part4\\model_environment.json": "736d6900de35bddd313528e8a51430e202c79b53121c0466bd1fbd1367261137",
+    "results\\part4\\residuals_by_observed_change.csv": "4613390777f55fbef5d677b5e8a22d34c0605d193b89a79419e81758e09692ef",
+    "results\\part4\\selected_spline_parameters.csv": "3471eb2c17f3ea8e49f2d6ad1648b5424ce9c10495acb7344a08e835e42b3223",
+    "results\\part4\\spline_tuning_results.csv": "5b23127677b6541c391f30427cd3e0fc8d9d3f614d4da5c1ecffb3ea30577e02"
+  },
+  "load_version_warnings": [],
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "joblib": "1.5.3",
+    "matplotlib": "3.10.8"
+  }
+}

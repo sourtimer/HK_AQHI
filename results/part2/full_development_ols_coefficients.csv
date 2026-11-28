@@ -1,0 +1,42 @@
+Model,Term,Coefficient
+OLS (history),Intercept,0.036104401811418274
+OLS (history),Lag_1,0.8961277180753214
+OLS (history),Lag_24,0.02273173150380141
+OLS (history),Lag_168,0.024050519555277868
+OLS (history),Rolling_Mean_24,0.046090859603355495
+OLS (history + calendar),Intercept,0.03932630965377282
+OLS (history + calendar),Lag_1,0.8832100411800026
+OLS (history + calendar),Lag_24,-0.004170203490004451
+OLS (history + calendar),Lag_168,0.00844010213854783
+OLS (history + calendar),Rolling_Mean_24,0.07905217699353492
+OLS (history + calendar),Month_sin,0.015838262839800558
+OLS (history + calendar),Month_cos,0.023000636638673355
+OLS (history + calendar),Hour_2,-0.02381681181215025
+OLS (history + calendar),Hour_3,-0.027096382920679028
+OLS (history + calendar),Hour_4,-0.010084148587117717
+OLS (history + calendar),Hour_5,-0.012658281209243831
+OLS (history + calendar),Hour_6,-0.02047765309405892
+OLS (history + calendar),Hour_7,-0.011832291616449993
+OLS (history + calendar),Hour_8,0.02361794622984127
+OLS (history + calendar),Hour_9,0.04111415657152718
+OLS (history + calendar),Hour_10,0.10028744429832252
+OLS (history + calendar),Hour_11,0.1688679325981672
+OLS (history + calendar),Hour_12,0.1939511722797356
+OLS (history + calendar),Hour_13,0.24088890931026843
+OLS (history + calendar),Hour_14,0.20712214406643675
+OLS (history + calendar),Hour_15,0.19001950922283267
+OLS (history + calendar),Hour_16,0.18071612312283267
+OLS (history + calendar),Hour_17,0.1544874738616573
+OLS (history + calendar),Hour_18,0.09415072202171412
+OLS (history + calendar),Hour_19,0.049715358402966765
+OLS (history + calendar),Hour_20,0.02252180361621207
+OLS (history + calendar),Hour_21,0.01274365809216294
+OLS (history + calendar),Hour_22,-0.013899250569175162
+OLS (history + calendar),Hour_23,-0.005990110158190995
+OLS (history + calendar),Hour_24,0.009721239151335596
+OLS (history + calendar),Weekday_1,-0.014012756009748373
+OLS (history + calendar),Weekday_2,0.007134215624238606
+OLS (history + calendar),Weekday_3,0.013148329087781878
+OLS (history + calendar),Weekday_4,0.017947953653642337
+OLS (history + calendar),Weekday_5,0.01967527364923098
+OLS (history + calendar),Weekday_6,-0.002916811197828298
